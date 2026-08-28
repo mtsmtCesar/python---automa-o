@@ -62,9 +62,9 @@ for IP in IP_LIST:
     RTR = {
         'device_type': 'dell_force10',
         'ip': IP,
-        'username': 'CIMatsumoto',
-        'secret': 'M@t19u13o20o',
-        'password': 'M@t19u13o20o',
+        'username': credenciais.USUARIO,
+        'secret': credenciais.SENHA,
+        'password': credenciais.SENHA,
         'verbose': 'True',
         'global_delay_factor': 0 
     }
@@ -79,9 +79,9 @@ for IP in IP_LIST:
         RTR2 = {
             'device_type': 'dell_force10',
             'ip': IP,
-            'username': 'admin',
-            'secret': 'AleSP@2019',
-            'password': 'AleSP@2019',
+            'username': credenciais.SW_ADMIN_USER,
+            'secret': credenciais.SW_ADMIN_PASS,
+            'password': credenciais.SW_ADMIN_PASS,
             'verbose': 'True',
             'global_delay_factor': 0 
         }
