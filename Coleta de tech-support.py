@@ -48,9 +48,9 @@ for IP in IP_LIST:
         
         # 2ª Tentativa de conexão (Fallback)
         RTR2 = RTR.copy()
-        RTR2['username'] = 'admin'
-        RTR2['password'] = 'AleSP@2019'
-        RTR2['secret'] = 'AleSP@2019'
+        RTR2['username'] = credenciais.SW_ADMIN_USER
+        RTR2['password'] = credenciais.SW_ADMIN_PASS
+        RTR2['secret'] = credenciais.SW_ADMIN_PASS
         
         try:
             net_connect = ConnectHandler(**RTR2)
