@@ -13,11 +13,6 @@ IP_LIST = ['172.16.14.47']  #open('ip_SSH')
 TNOW = TNOW.strftime("%d-%m-%y-%Hh%Mm%Ss")
 
 
-# Passando comando ao Switch 3com via Telnet:
-HOST = "localhost"
-user = "CIMatsumoto"
-password = "M@t19u13o20o"
-
 '''ip_miniswitches = open('miniswitches_ip')
 
 for ip in ip_miniswitches:
